@@ -1,0 +1,144 @@
+{
+  "name": "malaria-deaths",
+  "title": "Estimated malaria deaths by country and WHO region",
+  "description": "WHO annual malaria mortality estimates with uncertainty bounds for 107 countries and territories, six regions and the world, 2000\u20132025. Frozen 10 December 2026.",
+  "licenses": [
+    {
+      "name": "WHO data terms and conditions",
+      "path": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+      "title": "WHO data terms: public-health purposes, attribution and restrictions; not an open licence"
+    }
+  ],
+  "sources": [
+    {
+      "name": "World Health Organization Global Health Observatory: MALARIA_EST_DEATHS",
+      "path": "https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "country-estimates",
+      "path": "data/country-estimates.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "location_code",
+            "type": "string",
+            "description": "WHO country or aggregate code; not all codes denote sovereign states."
+          },
+          {
+            "name": "location_name",
+            "type": "string",
+            "description": "WHO country/territory name or region/world label."
+          },
+          {
+            "name": "location_type",
+            "type": "string",
+            "description": "WHO SpatialDimType: COUNTRY, REGION or GLOBAL."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "estimated_deaths",
+            "type": "number",
+            "description": "Estimated number of deaths due to malaria, persons."
+          },
+          {
+            "name": "lower_bound_deaths",
+            "type": "number",
+            "description": "WHO lower uncertainty bound, persons; blank if not supplied."
+          },
+          {
+            "name": "upper_bound_deaths",
+            "type": "number",
+            "description": "WHO upper uncertainty bound, persons; blank if not supplied."
+          },
+          {
+            "name": "source_display_value",
+            "type": "string",
+            "description": "Original WHO formatted estimate and bounds."
+          },
+          {
+            "name": "source_updated_at",
+            "type": "datetime",
+            "description": "WHO API record Date, preserved with timezone."
+          }
+        ],
+        "primaryKey": [
+          "location_code",
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "aggregate-estimates",
+      "path": "data/aggregate-estimates.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "location_code",
+            "type": "string",
+            "description": "WHO country or aggregate code; not all codes denote sovereign states."
+          },
+          {
+            "name": "location_name",
+            "type": "string",
+            "description": "WHO country/territory name or region/world label."
+          },
+          {
+            "name": "location_type",
+            "type": "string",
+            "description": "WHO SpatialDimType: COUNTRY, REGION or GLOBAL."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "estimated_deaths",
+            "type": "number",
+            "description": "Estimated number of deaths due to malaria, persons."
+          },
+          {
+            "name": "lower_bound_deaths",
+            "type": "number",
+            "description": "WHO lower uncertainty bound, persons; blank if not supplied."
+          },
+          {
+            "name": "upper_bound_deaths",
+            "type": "number",
+            "description": "WHO upper uncertainty bound, persons; blank if not supplied."
+          },
+          {
+            "name": "source_display_value",
+            "type": "string",
+            "description": "Original WHO formatted estimate and bounds."
+          },
+          {
+            "name": "source_updated_at",
+            "type": "datetime",
+            "description": "WHO API record Date, preserved with timezone."
+          }
+        ],
+        "primaryKey": [
+          "location_code",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [],
+  "status": "structured"
+}

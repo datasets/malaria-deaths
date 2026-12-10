@@ -1,0 +1,21 @@
+{
+  "retrieved_at": "2026-12-10T13:24:00.794523+00:00",
+  "snapshot": "2026-12-10",
+  "files": [
+    {
+      "file": "malaria-est-deaths.json",
+      "url": "https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS",
+      "sha256": "eb244dec20257304a3416fc7ec55352c7602b158cd589c17bf7ed62a4d1b0b71"
+    },
+    {
+      "file": "countries.json",
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues",
+      "sha256": "7db1dabf96910634c222bb5d752ec1add3b2872d587684619b19666ef17ce410"
+    },
+    {
+      "file": "who-data-terms.html",
+      "url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+      "sha256": "7cb763165b9eef069dc2cce13b2835adfeeb5d66b7939c8fd61b0d6079a4cd8b"
+    }
+  ]
+}
