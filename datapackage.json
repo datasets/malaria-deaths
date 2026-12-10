@@ -1,7 +1,7 @@
 {
   "name": "malaria-deaths",
   "title": "Estimated malaria deaths by country and WHO region",
-  "description": "WHO annual malaria mortality estimates with uncertainty bounds for 107 countries and territories, six regions and the world, 2000\u20132025. Frozen 10 December 2026.",
+  "description": "WHO estimates of deaths from malaria each year, 2000–2025, for 107 countries, six regions and the world. About 630,000 people died in 2025, up from a low of 550,000 in 2018.",
   "licenses": [
     {
       "name": "WHO data terms and conditions",
@@ -139,5 +139,109 @@
       }
     }
   ],
-  "status": "structured"
+  "status": "structured",
+  "views": [
+    {
+      "name": "global-deaths",
+      "title": "Malaria deaths worldwide have risen since 2018",
+      "resources": [
+        "aggregate-estimates"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.location_code === 'GLOBAL'"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "y"
+          },
+          {
+            "calculate": "toNumber(datum.estimated_deaths)",
+            "as": "est"
+          },
+          {
+            "calculate": "toNumber(datum.lower_bound_deaths)",
+            "as": "lo"
+          },
+          {
+            "calculate": "toNumber(datum.upper_bound_deaths)",
+            "as": "hi"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "area",
+              "color": "#1d4ed8",
+              "opacity": 0.15
+            },
+            "encoding": {
+              "y": {
+                "field": "lo",
+                "type": "quantitative"
+              },
+              "y2": {
+                "field": "hi"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "line",
+              "color": "#1d4ed8",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "est",
+                "type": "quantitative"
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "y",
+            "type": "quantitative",
+            "scale": {
+              "zero": false
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 6
+            }
+          },
+          "y": {
+            "type": "quantitative",
+            "scale": {
+              "zero": true
+            },
+            "axis": {
+              "title": "Estimated deaths a year (shaded: WHO uncertainty range)",
+              "format": "~s"
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#555555",
+            "titleColor": "#555555",
+            "gridColor": "#e5e5e5",
+            "domainColor": "#999999"
+          }
+        }
+      }
+    }
+  ]
 }
