@@ -1,7 +1,7 @@
 {
   "name": "malaria-deaths",
   "title": "Estimated malaria deaths by country and WHO region",
-  "description": "WHO estimates of deaths from malaria each year, 2000–2025, for 107 countries, six regions and the world. About 630,000 people died in 2025, up from a low of 550,000 in 2018.",
+  "description": "About 630,000 people died of malaria in 2025, up from a low of 550,000 in 2018. WHO estimates of deaths from malaria each year, 2000–2025, for 107 countries, six WHO regions and the world.",
   "licenses": [
     {
       "name": "WHO data terms and conditions",
@@ -177,7 +177,7 @@
           {
             "mark": {
               "type": "area",
-              "color": "#1d4ed8",
+              "color": "#111827",
               "opacity": 0.15
             },
             "encoding": {
@@ -193,7 +193,7 @@
           {
             "mark": {
               "type": "line",
-              "color": "#1d4ed8",
+              "color": "#111827",
               "strokeWidth": 2.5
             },
             "encoding": {

@@ -1,4 +1,4 @@
-Annual WHO estimates of deaths due to malaria, with the lower and upper uncertainty bounds supplied by the source. The tables cover 2000–2025: 107 countries and territories, six WHO regions and the world. This is a frozen snapshot retrieved on 10 December 2026; the API records are dated 9 December 2026.
+About 630,000 people died of malaria in 2025, up from a low of 550,000 in 2018. Annual WHO estimates of deaths due to malaria, with the lower and upper uncertainty bounds supplied by the source. The tables cover 2000–2025: 107 countries and territories, six WHO regions and the world. This is a frozen snapshot retrieved on 10 December 2026; the API records are dated 9 December 2026.
 
 ## What stands out
 
