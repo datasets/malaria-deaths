@@ -6,6 +6,10 @@ WHO estimates about 630,000 malaria deaths worldwide in 2025, with source uncert
 
 ![Global estimated malaria deaths, 2000–2025](charts/global-trend.svg)
 
+## Stories from this data
+
+- [Has the long fall in malaria deaths gone into reverse?](https://datahub.io/blog/malaria-deaths-rising): WHO estimates malaria killed about 630,000 people in 2025, 15% more than at the 2018 low, undoing more than a quarter of the progress made since 2000.
+
 ## Data
 
 - `country-estimates.csv`: 2,782 country/territory-year observations, 107 locations with 26 annual observations each.
